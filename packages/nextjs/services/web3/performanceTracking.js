@@ -26,7 +26,7 @@ async function getCodehash(addr) {
 
 async function main() {
   const arbWasm = new ethers.Contract(arbWasmAddress, arbWasmAbi, provider);
-  const cache = new ethers.Contract("0x0000000000000000000000000000000000000072", arbWasmCacheAbi, signer);
+  const cache = new ethers.Contract("0xa6e41ffd769491a42a6e5ce453259b93983a22ef", arbWasmCacheAbi, signer);
   const codehash = await getCodehash(STYLUS_CONTRACT_ADDRESS);
 
   console.log("📋 Program Init Gas Analysis");
